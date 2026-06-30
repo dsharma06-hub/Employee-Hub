@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>EmployeeHub</title>
+</head>
+<body>
+    <div class="container">
+
+        <!-- Heading -->
+        <h1 id="title">EMPLOYEE HUB</h1>
+
+         <!-- Search -->
+        <div class="search-box">
+            <input type="text" id="search" placeholder="Search Employee..." required>
+            <span id="clearSearch">Clear</span>
+        </div>
+
+        <!-- Employee Form -->
+        <form id="employeeForm">
+            <div class="form-group">
+                    <label for="name">Employee Name</label>
+                    <input type="text" id="name" placeholder="Enter Employee Name">
+                    <small id="nameError" class="error"></small>
+            </div>
+
+            <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Enter Employee Email">
+                    <small id="emailError" class="error"></small>
+            </div>
+            
+            <div class="form-group">
+                <label for="department">Department</label>
+                <select name="depart" id="department" required>
+
+                <option value="">Select Department</option>
+
+                <option value="IT">IT</option>
+
+                <option value="HR">HR</option>
+
+                <option value="Finance">Finance</option>
+
+                <option value="Marketing">Marketing</option>
+
+                <option value="Sales">Sales</option>
+                </select>
+                <small id="departmentError" class="error"></small>
+            </div>
+            <div class="form-group">
+                <label for="salary">Salary</label>
+                <input type="number" id="salary" placeholder="Enter Employee Salary">
+                <small id="salaryError" class="error"></small>
+            </div>
+            <button type="submit" id="addBtn">
+                Add Employee
+            </button>
+        </form> 
+
+        <!-- Employee Counter -->
+        <div class="counter">
+            <h3>
+                Total Employees :
+                <span id="count">0</span>
+            </h3>
+        </div>
+
+        <!-- Employee Table -->
+        <table id="employeeTable">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Department</th>
+                    <th>Salary</th>
+                    <th>Edit</th>
+                    <th>Delete</th>
+                </tr>
+            </thead>
+            <tbody id="employeeList">
+            </tbody>
+        </table>
+    </div> 
+<script src="script.js"></script>
+</body>
+</html>
